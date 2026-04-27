@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "UUID-0.37.tar.gz",
+      "gost12": "ae0e3c0679fec57ecf1bde230a7912889bf55fd1d0db8a074c54f737fff114e2",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "UUID-0.37.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/J/JR/JRM/UUID-0.37.tar.gz",
+      "sha256": "02f5afe2b4386e09b6cb3a39b5a102b74e789a3e29722994a20a8e3285c561c7",
+      "size": 72506,
+      "token": "https://cpan.metacpan.org/authors/id/J/JR/JRM/UUID-0.37.tar.gz",
+      "wanted": "UUID-0.37.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-UUID",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.37-1",
+    "name": "perl-UUID",
+    "release": "1",
+    "version": "0.37"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-UUID.spec",
+    "gost12": "fd40e0683a9fc96aa153ffd320bef19d03b07817bfd194997340d73c990db454",
+    "preprocessed_sha256": "f9010ed79fb187cbd6e6c7d6496c09b290fb60e3651ba492a44353b286f7fc73",
+    "sha256": "4356f8a94698092a9fa9723270804eb03c0c09398f6df7050b2846530a31468d"
+  }
+}

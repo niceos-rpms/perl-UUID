@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/UUID"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0 AND (GPL-1.0-or-later OR Artistic-1.0-Perl) AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "perl-UUID",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-UUID"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.37-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4356f8a94698092a9fa9723270804eb03c0c09398f6df7050b2846530a31468d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "454ef2144375d3c3cf6607888347efa00e5c116821c6bea4971db0df333217ad"
+        }
+      ],
+      "purl": "pkg:rpm/perl-UUID@0.37-1",
+      "type": "library",
+      "version": "0.37-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "02f5afe2b4386e09b6cb3a39b5a102b74e789a3e29722994a20a8e3285c561c7"
+        }
+      ],
+      "name": "UUID-0.37.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/J/JR/JRM/UUID-0.37.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "UUID-0.37.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/UUID"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0 AND (GPL-1.0-or-later OR Artistic-1.0-Perl) AND LicenseRef-Fedora-Public-Domain"
+          }
+        }
+      ],
+      "name": "perl-UUID",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-UUID"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.37-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4356f8a94698092a9fa9723270804eb03c0c09398f6df7050b2846530a31468d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "454ef2144375d3c3cf6607888347efa00e5c116821c6bea4971db0df333217ad"
+        }
+      ],
+      "purl": "pkg:rpm/perl-UUID@0.37-1",
+      "type": "library",
+      "version": "0.37-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
